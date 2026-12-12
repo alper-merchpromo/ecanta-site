@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECANTA</title>
+<meta name="description" content="Bildiğiniz ECANTA, şimdi yeni bir döneme hazırlanıyor. Çok yakında.">
+<meta property="og:title" content="ECANTA">
+<meta property="og:description" content="Yeni bir döneme hazırlanıyoruz. Çok yakında.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    min-height:100%;display:flex;flex-direction:column;
+    background:#fff;color:#111;
+    font-family:Arial,Helvetica,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  header{padding:28px 20px 0;text-align:center}
+  .logo{display:inline-block;width:120px;height:auto}
+  .wordmark{
+    display:none;font-family:"DM Sans",sans-serif;font-weight:700;
+    font-size:26px;letter-spacing:.06em;color:#111;text-decoration:none
+  }
+  main{
+    flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;padding:48px 24px 64px
+  }
+  h1{
+    font-family:"DM Sans",sans-serif;font-weight:700;
+    font-size:clamp(30px,6vw,40px);line-height:1.2;letter-spacing:-.01em;
+    max-width:16ch
+  }
+  p{font-size:18px;line-height:1.75;color:#222;max-width:34em}
+  h1 + p{margin-top:28px}
+  p + p{margin-top:14px}
+  hr{width:76px;border:0;border-top:1px solid #d6d6d6;margin:34px auto}
+  .soon{font-family:"DM Sans",sans-serif;font-weight:600;font-size:20px;color:#111}
+  footer{padding:24px 20px 32px;text-align:center;font-size:13px;color:#777}
+  footer a{color:inherit}
+</style>
+</head>
+<body>
+<header>
+  <img class="logo" src="assets/ecanta-logo.png" alt="ECANTA"
+       onerror="this.style.display='none';document.querySelector('.wordmark').style.display='inline-block'">
+  <span class="wordmark">ECANTA</span>
+</header>
+
+<main>
+  <h1>Yeni Bir Döneme Hazırlanıyoruz.</h1>
+  <p>Her şeyin başladığı noktadan, bambaşka bir yere doğru ilerliyoruz.</p>
+  <p>Bildiğiniz ECANTA, şimdi yeni bir döneme hazırlanıyor.</p>
+  <hr>
+  <p class="soon">Çok yakında.</p>
+</main>
+
+<footer>© ECANTA</footer>
+</body>
+</html>
